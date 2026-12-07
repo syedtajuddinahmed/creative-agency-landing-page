@@ -1,0 +1,99 @@
+/* ========================================
+            Common CSS Start
+====================================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+a {
+  text-decoration: none;
+}
+
+ul,
+ol,
+li {
+  list-style: none;
+}
+
+button {
+  border: none;
+}
+
+body {
+  background-color: #e5e5e5;
+  font-family: "Inter", sans-serif;
+}
+.container {
+  max-width: 1170px;
+  margin: 0 auto;
+  /* margin-inline: auto; */
+}
+/* ========================================
+            Common CSS End
+====================================== */
+nav {
+  padding-block: 34px;
+}
+
+.main_menu {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.main_menu .menu ul {
+  display: flex;
+  gap: 58px;
+}
+.main_menu .menu ul li {
+  position: relative;
+}
+
+.main_menu .menu ul li a {
+  font-size: 18px;
+  font-weight: 500;
+  line-height: normal;
+  color: #181818;
+  transition: all linear 0.3s;
+}
+
+.main_menu .menu ul li.active a {
+  color: #5956e8;
+}
+
+.main_menu .menu ul li a:hover {
+  color: #5956e8;
+}
+
+.main_menu .menu ul li.active::after {
+  content: "";
+  background-color: #5956e8;
+  height: 5px;
+  width: 5px;
+  position: absolute;
+  border-radius: 50%;
+  bottom: -13px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+nav .main_menu .buttons button {
+  font-size: 18px;
+  font-weight: 500;
+  color: #ffffff;
+  line-height: normal;
+  padding: 13px 23.5px;
+  background-color: #5956e8;
+  border-radius: 10px;
+  cursor: pointer;
+}
+/* ========================================
+            NavBar Start
+====================================== */
+
+/* ========================================
+            NavBar End
+====================================== */
