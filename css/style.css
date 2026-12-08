@@ -1,6 +1,14 @@
 /* ========================================
             Common CSS Start
 ====================================== */
+:root {
+  --primary-color: #5956e8;
+  --body-color: #e5e5e5;
+  --black-color: #181818;
+  --white-color: #ffffff;
+  --border-color: #e3e3e3;
+  --black70-color: rgba(24, 24, 24, 0.7);
+}
 * {
   margin: 0;
   padding: 0;
@@ -22,16 +30,37 @@ button {
 }
 
 body {
-  background-color: #e5e5e5;
+  background-color: var(--body-color);
   font-family: "Inter", sans-serif;
 }
 .container {
   max-width: 1170px;
   margin: 0 auto;
-  /* margin-inline: auto; */
+}
+
+.section_header {
+  max-width: 542px;
+  margin-inline: auto;
+  text-align: center;
+}
+.section_header h1 {
+  font-size: 40px;
+  font-weight: 700;
+  line-height: normal;
+  padding-bottom: 20px;
+}
+.section_header p {
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 27px;
+  color: var(--black70-color);
 }
 /* ========================================
             Common CSS End
+====================================== */
+
+/* ========================================
+            NavBar Start
 ====================================== */
 nav {
   padding-block: 34px;
@@ -56,21 +85,21 @@ nav {
   font-size: 18px;
   font-weight: 500;
   line-height: normal;
-  color: #181818;
+  color: var(--black-color);
   transition: all linear 0.3s;
 }
 
 .main_menu .menu ul li.active a {
-  color: #5956e8;
+  color: var(--primary-color);
 }
 
 .main_menu .menu ul li a:hover {
-  color: #5956e8;
+  color: var(--primary-color);
 }
 
 .main_menu .menu ul li.active::after {
   content: "";
-  background-color: #5956e8;
+  background-color: var(--primary-color);
   height: 5px;
   width: 5px;
   position: absolute;
@@ -80,20 +109,119 @@ nav {
   transform: translateX(-50%);
 }
 
-nav .main_menu .buttons button {
+nav .main_menu .buttons a {
   font-size: 18px;
   font-weight: 500;
-  color: #ffffff;
+  color: var(--white-color);
   line-height: normal;
   padding: 13px 23.5px;
-  background-color: #5956e8;
+  background-color: var(--primary-color);
   border-radius: 10px;
   cursor: pointer;
 }
 /* ========================================
-            NavBar Start
+                NavBar End
 ====================================== */
 
 /* ========================================
-            NavBar End
+            Banner Section Start
+====================================== */
+#banner {
+  padding-block: 182px;
+  background-color: var(--primary-color);
+}
+
+#banner .container .banner_content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 77px;
+}
+
+#banner .container .banner_content .banner_info h1 {
+  font-size: 30px;
+  font-weight: 700;
+  line-height: 80px;
+  color: #fffefe;
+}
+#banner .container .banner_content .banner_info p {
+  margin-top: 105px;
+  margin-bottom: 30px;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 27px;
+  color: var(--white-color);
+}
+#banner .container .banner_content .banner_info a {
+  display: inline-block;
+  font-size: 18px;
+  font-weight: 500;
+  line-height: normal;
+  color: var(--primary-color);
+  padding: 13px 22px;
+  background-color: var(--white-color);
+  border-radius: 10px;
+}
+/* ========================================
+            Banner Section End
+====================================== */
+
+/* ========================================
+        Our Services Section Start
+====================================== */
+#our_services {
+  background: var(--white-color);
+  padding-top: 100px;
+}
+#our_services .container {
+}
+#our_services .container .section_header {
+}
+
+#our_services .service_grid {
+  display: flex;
+  gap: 30px;
+  padding-top: 50px;
+  flex-wrap: wrap;
+}
+#our_services .container .service_grid .service_item {
+  width: calc(33.33% - 20px);
+  background: var(--white-color);
+  border: 0.5px solid var(--border-color);
+  padding: 63px 48px;
+  border-radius: 10px;
+  transition: all linear 0.3s;
+  cursor: pointer;
+}
+
+#our_services .container .service_grid .service_item:hover {
+  box-shadow: 0 6px 35px 0 rgba(0, 0, 0, 0.1);
+}
+#our_services .container .service_grid .service_item .icon {
+}
+#our_services .container .service_grid .service_item .icon img {
+  padding: 17px;
+  border: 1px solid var(--primary-color);
+  border-radius: 10px;
+  margin-bottom: 30px;
+}
+
+#our_services .container .service_grid .service_item .item_info {
+}
+#our_services .container .service_grid .service_item .item_info h3 {
+  font-size: 25px;
+  font-weight: 700;
+  line-height: auto;
+  color: var(--black-color);
+}
+
+#our_services .container .service_grid .service_item .item_info p {
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 27px;
+  color: var(--black70-color);
+}
+
+/* ========================================
+        Our Services Section End
 ====================================== */
