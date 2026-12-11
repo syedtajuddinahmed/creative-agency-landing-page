@@ -3,7 +3,7 @@
 ====================================== */
 :root {
   --primary-color: #5956e8;
-  --body-color: #e5e5e5;
+  --body-color: #ffffff;
   --black-color: #181818;
   --white-color: #ffffff;
   --border-color: #e3e3e3;
@@ -198,12 +198,27 @@ nav .main_menu .buttons a {
   box-shadow: 0 6px 35px 0 rgba(0, 0, 0, 0.1);
 }
 #our_services .container .service_grid .service_item .icon {
+  width: 71px;
+  height: 71px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+  background-color: var(--white-color);
+  border: 1px solid var(--primary-color);
+  transition: all linear 0.3s;
+}
+#our_services .container .service_grid .service_item:hover .icon {
+  background-color: var(--primary-color);
+}
+
+#our_services .container .service_grid .service_item:hover .icon svg path {
+  fill: var(--white-color);
 }
 #our_services .container .service_grid .service_item .icon img {
   padding: 17px;
   border: 1px solid var(--primary-color);
   border-radius: 10px;
-  margin-bottom: 30px;
 }
 
 #our_services .container .service_grid .service_item .item_info {
@@ -213,6 +228,8 @@ nav .main_menu .buttons a {
   font-weight: 700;
   line-height: auto;
   color: var(--black-color);
+  padding-top: 30px;
+  padding-bottom: 20px;
 }
 
 #our_services .container .service_grid .service_item .item_info p {
@@ -224,4 +241,61 @@ nav .main_menu .buttons a {
 
 /* ========================================
         Our Services Section End
+====================================== */
+
+/* ========================================
+        Work Portfolio Section Start
+====================================== */
+#work_portfolio {
+}
+#work_portfolio .container {
+}
+#work_portfolio .container .section_header {
+}
+#work_portfolio .container .section_header h1 {
+  padding-top: 100px;
+}
+#work_portfolio .container .section_header p {
+  padding-bottom: 30px;
+}
+#work_portfolio .container .portfolio_menu {
+  margin-inline: auto;
+  background-color: rgba(89, 86, 235, 0.05);
+  border-radius: 10px;
+  max-width: 900px;
+}
+#work_portfolio .container .portfolio_menu ul {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+#work_portfolio .container .portfolio_menu ul li {
+  position: relative;
+  padding: 23px 28px;
+  height: 70px;
+}
+#work_portfolio .container .portfolio_menu ul li button {
+  font-size: 20px;
+  font-weight: 600;
+  line-height: normal;
+  color: var(--black-color);
+  background-color: rgba(89, 86, 235, 0.05);
+}
+
+#work_portfolio .container .portfolio_menu ul li.active button {
+  color: var(--primary-color);
+}
+
+#work_portfolio .container .portfolio_menu ul li.active::after {
+  content: "";
+  background-color: var(--primary-color);
+  height: 4px;
+  width: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+/* ========================================
+        Work Portfolio Section End
 ====================================== */
