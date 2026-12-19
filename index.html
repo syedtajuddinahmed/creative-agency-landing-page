@@ -239,39 +239,88 @@
     <!-- ========================================
            Work Portfolio Section Start
     ====================================== -->
-    <section id="work_portfolio">
+    <section id="portfolio">
       <div class="container">
-        <div class="section_header">
-          <h1>Our Work Portfolio</h1>
+        <div class="portfolio_heading">
+          <h2>Our Work Portfolio</h2>
           <p>
             There are many variations of passages of Lorem Ipsum available, but
             the majority have suffered alteration in some form.
           </p>
         </div>
 
+        <!-- Portfolio Menu -->
         <div class="portfolio_menu">
-          <ul>
-            <li><button>All</button></li>
-            <li class="active"><button>Graphic Design</button></li>
-            <li><button>Mobile App</button></li>
-            <li><button>Web Development</button></li>
-            <li><button>Web Design</button></li>
-          </ul>
+          <button data-filter="all">All</button>
+          <button class="active" data-filter="graphic">Graphic Design</button>
+          <button class="active" data-filter="mobile">Mobile App</button>
+          <button data-filter="development">Web Development</button>
+          <button data-filter="web">Web Design</button>
         </div>
 
-        <div class="portfolio_grid">
-          <div class="portfolio_item">
-            <img src="./images/portfolio-1.jpg" alt="image" />
-            <div class="text">
+        <!-- Portfolio Gallery -->
+        <div class="portfolio_gallery">
+          <div class="portfolio_item" data-category="graphic">
+            <img src="./images/work_portfolio_1.jpg" alt="Graphic Design" />
+            <div class="portfolio_overlay">
               <h3>Graphic Design</h3>
-              <a href="#"
-                >See Details
-                <span>
-                  <img
-                    src="./images/arrow-right.png"
-                    alt="arrow-right"
-                  /> </span
-              ></a>
+              <a href="#">See Details <span>→</span></a>
+            </div>
+          </div>
+
+          <div class="portfolio_item" data-category="graphic">
+            <img src="./images/work_portfolio_2.jpg" alt="Creative Design" />
+            <div class="portfolio_overlay">
+              <h3>Creative Design</h3>
+              <a href="#">See Details <span>→</span></a>
+            </div>
+          </div>
+
+          <div class="portfolio_item" data-category="web">
+            <img src="./images/work_portfolio_3.png" alt="Web Design" />
+            <div class="portfolio_overlay">
+              <h3>Web Design</h3>
+              <a href="#">See Details <span>→</span></a>
+            </div>
+          </div>
+
+          <div class="portfolio_item" data-category="development">
+            <img src="./images/work_portfolio_4.png" alt="Web Development" />
+            <div class="portfolio_overlay">
+              <h3>Web Development</h3>
+              <a href="#">See Details <span>→</span></a>
+            </div>
+          </div>
+
+          <div class="portfolio_item" data-category="mobile">
+            <img src="./images/work_portfolio_5.png" alt="Mobile App" />
+            <div class="portfolio_overlay">
+              <h3>Mobile App</h3>
+              <a href="#">See Details <span>→</span></a>
+            </div>
+          </div>
+
+          <div class="portfolio_item" data-category="web">
+            <img src="./images/work_portfolio_6.png" alt="Web Design" />
+            <div class="portfolio_overlay">
+              <h3>Web Design</h3>
+              <a href="#">See Details <span>→</span></a>
+            </div>
+          </div>
+
+          <div class="portfolio_item" data-category="graphic">
+            <img src="./images/work_portfolio_7.png" alt="Graphic Design" />
+            <div class="portfolio_overlay">
+              <h3>Graphic Design</h3>
+              <a href="#">See Details <span>→</span></a>
+            </div>
+          </div>
+
+          <div class="portfolio_item" data-category="mobile">
+            <img src="./images/work_portfolio_8.png" alt="Mobile App" />
+            <div class="portfolio_overlay">
+              <h3>Mobile App</h3>
+              <a href="#">See Details <span>→</span></a>
             </div>
           </div>
         </div>

@@ -246,56 +246,174 @@ nav .main_menu .buttons a {
 /* ========================================
         Work Portfolio Section Start
 ====================================== */
-#work_portfolio {
-}
-#work_portfolio .container {
-}
-#work_portfolio .container .section_header {
-}
-#work_portfolio .container .section_header h1 {
-  padding-top: 100px;
-}
-#work_portfolio .container .section_header p {
-  padding-bottom: 30px;
-}
-#work_portfolio .container .portfolio_menu {
-  margin-inline: auto;
-  background-color: rgba(89, 86, 235, 0.05);
-  border-radius: 10px;
-  max-width: 900px;
-}
-#work_portfolio .container .portfolio_menu ul {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  position: relative;
-}
-#work_portfolio .container .portfolio_menu ul li {
-  position: relative;
-  padding: 23px 28px;
-  height: 70px;
-}
-#work_portfolio .container .portfolio_menu ul li button {
-  font-size: 20px;
-  font-weight: 600;
-  line-height: normal;
-  color: var(--black-color);
-  background-color: rgba(89, 86, 235, 0.05);
+#portfolio {
+  padding: 100px 0;
+  background-color: var(--white-color);
 }
 
-#work_portfolio .container .portfolio_menu ul li.active button {
+#portfolio .portfolio_heading {
+  text-align: center;
+  margin-bottom: 29px;
+}
+
+#portfolio .portfolio_heading h2 {
+  font-size: 40px;
+  font-weight: 700;
+  color: var(--black-color);
+}
+
+#portfolio .portfolio_heading p {
+  max-width: 542px;
+  margin: 20px auto 0;
+  font-size: 16px;
+  line-height: 27px;
+  font-weight: 400;
+  color: var(--black70-color);
+}
+
+/* Portfolio Menu */
+#portfolio .portfolio_menu {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  width: fit-content;
+  margin: 0 auto 73px;
+  padding: 23px 28px;
+  background-color: rgba(89, 86, 235, 0.05);
+  border-radius: 10px;
+}
+
+#portfolio .portfolio_menu button {
+  position: relative;
+  padding: 10px 16px;
+  border: none;
+  background: transparent;
+  color: var(--black-color);
+  font-size: 20px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#portfolio .portfolio_menu button:hover,
+#portfolio .portfolio_menu button.active {
   color: var(--primary-color);
 }
 
-#work_portfolio .container .portfolio_menu ul li.active::after {
+#portfolio .portfolio_menu button.active::before {
   content: "";
-  background-color: var(--primary-color);
-  height: 4px;
-  width: 100%;
   position: absolute;
-  top: 0;
-  left: 0;
+  top: -22px;
+  left: 50%;
+  width: 100%;
+  height: 4px;
+  background-color: var(--primary-color);
+  transform: translateX(-50%);
 }
+
+/* Portfolio Gallery */
+#portfolio .portfolio_gallery {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+}
+
+#portfolio .portfolio_item {
+  position: relative;
+  height: 319px;
+  overflow: hidden;
+  border-radius: 10px;
+}
+
+#portfolio .portfolio_item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: 0.4s ease;
+}
+
+#portfolio .portfolio_item:hover img {
+  transform: scale(1.08);
+}
+
+#portfolio .portfolio_overlay {
+  position: absolute;
+  left: 8%;
+  bottom: 6%;
+  width: 84%;
+  padding: 25px 40.5px;
+  background-color: var(--primary-color);
+  color: var(--white-color);
+  border-radius: 10px;
+  text-align: center;
+  opacity: 0;
+  transition: 0.3s ease;
+}
+
+#portfolio .portfolio_item:hover .portfolio_overlay {
+  opacity: 1;
+}
+
+#portfolio .portfolio_overlay h3 {
+  font-size: 24px;
+  font-weight: 600;
+  margin-bottom: 18px;
+}
+
+#portfolio .portfolio_overlay a {
+  display: inline-block;
+  color: #ffffff;
+  font-size: 18px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+#portfolio .portfolio_overlay a:hover {
+  opacity: 0.8;
+}
+
+#portfolio .portfolio_overlay a span {
+  margin-left: 10px;
+  font-size: 26px;
+  vertical-align: middle;
+}
+
+/* Responsive */
+@media (max-width: 991px) {
+  #portfolio .portfolio_gallery {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 767px) {
+  #portfolio .portfolio_gallery {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  #portfolio .portfolio_menu {
+    flex-wrap: wrap;
+    width: 100%;
+  }
+
+  #portfolio .portfolio_menu button {
+    padding: 8px 10px;
+    font-size: 11px;
+  }
+}
+
+@media (max-width: 480px) {
+  #portfolio .portfolio_gallery {
+    gap: 10px;
+  }
+
+  #portfolio .portfolio_item {
+    height: 160px;
+  }
+}
+/* Portfolio Section End */
+
 /* ========================================
         Work Portfolio Section End
 ====================================== */
